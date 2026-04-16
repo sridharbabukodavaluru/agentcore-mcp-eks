@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: mcp-system
+  labels:
+    app.kubernetes.io/part-of: agentcore-mcp
+    kubernetes.io/metadata.name: mcp-system
+

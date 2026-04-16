@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: agentcore-mcp-config
+  namespace: mcp-system
+  labels:
+    app.kubernetes.io/name: agentcore-mcp-server
+    app.kubernetes.io/part-of: agentcore-mcp
+data:
+  AGENTCORE_GATEWAY_ENDPOINT: "wss://replace-with-agentcore-gateway-endpoint.example.com/mcp/reverse"
+  MCP_SERVER_NAME: "eks-agentcore-mcp"
+  LOG_LEVEL: "INFO"
+  HEALTH_HOST: "0.0.0.0"
+  HEALTH_PORT: "8080"
+

@@ -1,0 +1,18 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: agentcore-mcp-server
+  namespace: mcp-system
+  labels:
+    app.kubernetes.io/name: agentcore-mcp-server
+    app.kubernetes.io/part-of: agentcore-mcp
+spec:
+  type: ClusterIP
+  selector:
+    app.kubernetes.io/name: agentcore-mcp-server
+  ports:
+    - name: health
+      port: 8080
+      targetPort: health
+      protocol: TCP
+

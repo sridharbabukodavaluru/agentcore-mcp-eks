@@ -1,0 +1,14 @@
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: agentcore-mcp-server
+  namespace: mcp-system
+  labels:
+    app.kubernetes.io/name: agentcore-mcp-server
+    app.kubernetes.io/part-of: agentcore-mcp
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: agentcore-mcp-server
+
